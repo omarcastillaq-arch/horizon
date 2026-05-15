@@ -1,0 +1,30 @@
+[submodule "Edge-AI-ECG-Jupyter-Notebook"]
+	path = Edge-AI-ECG-Jupyter-Notebook
+	url = https://github.com/omarcastillaq-arch/Edge-AI-ECG-Jupyter-Notebook.git
+[submodule "HRZ_IECG1A_firmware"]
+	path = HRZ_IECG1A_firmware
+	url = https://github.com/omarcastillaq-arch/HRZ_IECG1A_firmware.git
+[submodule "HRZ_Ionic_IoT_Holter_App"]
+	path = HRZ_Ionic_IoT_Holter_App
+	url = https://github.com/omarcastillaq-arch/HRZ_Ionic_IoT_Holter_App.git
+[submodule "HZM_IoT_Holter_Firmware_v2.0"]
+	path = HZM_IoT_Holter_Firmware_v2.0
+	url = https://github.com/omarcastillaq-arch/HZM_IoT_Holter_Firmware_v2.0.git
+[submodule "LDL1A"]
+	path = LDL1A
+	url = https://github.com/omarcastillaq-arch/LDL1A.git
+[submodule "ble_logger_db"]
+	path = ble_logger_db
+	url = https://github.com/omarcastillaq-arch/ble_logger_db.git
+[submodule "db_retriever_distributer"]
+	path = db_retriever_distributer
+	url = https://github.com/omarcastillaq-arch/db_retriever_distributer.git
+[submodule "ecg-broker"]
+	path = ecg-broker
+	url = https://github.com/omarcastillaq-arch/ecg-broker.git
+[submodule "hrzmed_wss"]
+	path = hrzmed_wss
+	url = https://github.com/omarcastillaq-arch/hrzmed_wss.git
+[submodule "web_ble_ecg"]
+	path = web_ble_ecg
+	url = https://github.com/omarcastillaq-arch/web_ble_ecg.git
